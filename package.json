@@ -1,0 +1,21 @@
+{
+  "name": "pharma-email-generator-backend",
+  "version": "1.0.0",
+  "description": "Backend and CLI tool to parse email templates, extract style tokens, and generate responsive emails using MJML and Vercel AI SDK with Azure OpenAI",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "generate": "node src/cli.js",
+    "generate:all": "node src/cli.js --all"
+  },
+  "dependencies": {
+    "@ai-sdk/azure": "^1.0.0",
+    "ai": "^4.0.0",
+    "cheerio": "^1.0.0-rc.12",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "fs-extra": "^11.2.0",
+    "mjml": "^4.15.3"
+  }
+}

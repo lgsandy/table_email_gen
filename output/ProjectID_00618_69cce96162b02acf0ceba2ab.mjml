@@ -1,0 +1,543 @@
+<mjml>
+  <mj-head>
+    <mj-attributes>
+      <mj-all font-family="Arial" />
+      <mj-text font-family="Arial" color="#000000" />
+      <mj-button font-family="Arial" background-color="#CF0A2C" color="#ffffff" />
+    </mj-attributes>
+    <mj-style inline="inline">
+#outlook a { padding:0; }
+body { margin:0;padding:0;-webkit-text-size-adjust:100%;-ms-text-size-adjust:100%; }
+table, td { border-collapse:collapse;mso-table-lspace:0pt;mso-table-rspace:0pt; }
+img { border:0;height:auto;line-height:100%; outline:none;text-decoration:none;-ms-interpolation-mode:bicubic; }
+p { display:block;margin:13px 0; }
+
+@media only screen and (min-width:320px) {
+  .mj-column-per-100 { width:100% !important; max-width: 100%; }
+  .mj-column-per-33-33 { width:33.33% !important; max-width: 33.33%; }
+  .mj-column-per-50 { width:50% !important; max-width: 50%; }
+  .mj-column-per-20 { width:20% !important; max-width: 20%; }
+  .mj-column-per-80 { width:80% !important; max-width: 80%; }
+}
+
+.moz-text-html .mj-column-per-100 { width:100% !important; max-width: 100%; }
+.moz-text-html .mj-column-per-33-33 { width:33.33% !important; max-width: 33.33%; }
+.moz-text-html .mj-column-per-50 { width:50% !important; max-width: 50%; }
+.moz-text-html .mj-column-per-20 { width:20% !important; max-width: 20%; }
+.moz-text-html .mj-column-per-80 { width:80% !important; max-width: 80%; }
+
+@media only screen and (max-width:320px) {
+  table.mj-full-width-mobile { width: 100% !important; }
+  td.mj-full-width-mobile { width: auto !important; }
+}
+
+a:-webkit-any-link {
+  cursor: auto;
+}
+img+div {
+  display: none;
+}
+img.g-img+div {
+  display: none;
+}
+u {
+  text-decoration: underline!important;
+}
+.blueLink {
+  color: blue !important;
+  text-decoration: underline !important;
+}
+h1, h2, h3, h4, h5, h6 { margin:0; }
+table, td { border-collapse: inherit; }
+li {text-align:-webkit-match-parent; display:list-item;}
+ul li {
+  margin-left: 0px !important;
+}
+ol li {
+  margin-left: 0px !important;
+}
+ul li span, ol li span {
+  display: inline !important;
+}
+.hideOnDesktop, .hideOnDesktop table, .hideOnDesktop p {
+  display: none;
+  mso-hide: all !important;
+}
+.hideOnDesktop-outlook, .hideOnDesktop-outlook table, .hideOnDesktop-outlook p {
+  display: none !important;
+  mso-hide: all !important;
+}
+@media (max-width:480px) {
+  .hideOnMobile {
+    display: none !important;
+  }
+  .hideOnDesktop, .hideOnDesktop p {
+    display: block !important;
+  }
+  .hideOnDesktop table {
+    display: table !important
+  }
+  .hideOnDesktop-outlook, .hideOnDesktop-outlook p{
+    display: block !important;
+  }
+  .hideOnDesktop-outlook table {
+    display: table-cell !important;
+  }
+  .mobileResponsive {
+    display: inline-block !important;
+    width: 100% !important;
+  }
+}
+sup{
+  line-height: 0;
+  vertical-align: super;
+}
+@media (max-width:480px) {
+  .section_blhq7 > table > tbody > tr > td {
+    padding: 65px 20px 60px 0px !important
+  }
+  .section_blhq7 > div > table > tbody > tr > td {
+    padding: 65px 20px 60px 0px !important
+  }
+  .wrapper_ewmiv > table > tbody > tr > td {
+    padding: 20px 0px 20px 0px !important
+  }
+  .wrapper_ewmiv > div > table > tbody > tr > td {
+    padding: 20px 0px 20px 0px !important
+  }
+  .element_exh96 > div {
+    font-size: 14px !important;
+    text-align: left !important
+  }
+  .element_exh96 {
+    padding: 30px 140px 0px 25px !important
+  }
+  .section_xbwur > table > tbody > tr > td {
+    padding: 0px 0px 0px 0px !important
+  }
+  .section_xbwur > div > table > tbody > tr > td {
+    padding: 0px 0px 0px 0px !important
+  }
+  .element_nu5is > div {
+    font-size: 13px !important;
+    text-align: left !important
+  }
+  .element_nu5is {
+    padding: 25px 25px 10px 25px !important
+  }
+  .section_g2xx8 > table > tbody > tr > td {
+    padding: 20px 0px 20px 0px !important
+  }
+  .section_g2xx8 > div > table > tbody > tr > td {
+    padding: 20px 0px 20px 0px !important
+  }
+  .section_39u7a > table > tbody > tr > td {
+    padding: 0px 0px 0px 0px !important
+  }
+  .section_39u7a > div > table > tbody > tr > td {
+    padding: 0px 0px 0px 0px !important
+  }
+  .element_939gd {
+    padding: 20px 0px 0px 0px !important
+  }
+  .section_5frzb > table > tbody > tr > td {
+    padding: 20px 0px 5px 0px !important
+  }
+  .section_5frzb > div > table > tbody > tr > td {
+    padding: 20px 0px 5px 0px !important
+  }
+  .element_3s1ig {
+    padding: 10px 25px 10px 25px !important;
+    text-align: center !important
+  }
+  .element_ulc0k {
+    padding: 10px 25px 10px 25px !important;
+    text-align: center !important
+  }
+  .column_ltwte > table > tbody > tr > td {
+    padding: 0px 0px 0px 0px !important
+  }
+  .column_ltwte > div > table > tbody > tr > td {
+    padding: 0px 0px 0px 0px !important
+  }
+  .element_uhz55 {
+    padding: 10px 25px 10px 25px !important;
+    text-align: center !important
+  }
+  .column_ni5uj > table > tbody > tr > td {
+    padding: 0px 0px 0px 0px !important
+  }
+  .column_ni5uj > div > table > tbody > tr > td {
+    padding: 0px 0px 0px 0px !important
+  }
+  .section_ql7jc > table > tbody > tr > td {
+    padding: 10px 0px 10px 0px !important
+  }
+  .section_ql7jc > div > table > tbody > tr > td {
+    padding: 10px 0px 10px 0px !important
+  }
+  .element_0z5fb {
+    padding: 10px 25px 10px 25px !important;
+    text-align: center !important
+  }
+  .section_3uqss > table > tbody > tr > td {
+    padding: 10px 0px 10px 0px !important
+  }
+  .section_3uqss > div > table > tbody > tr > td {
+    padding: 10px 0px 10px 0px !important
+  }
+  .element_z5xy8 {
+    padding: 10px 25px 0px 15px !important;
+    text-align: center !important
+  }
+  .element_qkqn9 > div {
+    font-size: 10px !important;
+    text-align: left !important
+  }
+  .element_qkqn9 {
+    padding: 15px 25px 5px 25px !important
+  }
+  .element_fpeor {
+    padding: 5px 25px 5px 25px !important
+  }
+  .element_fpeor > div {
+    font-size: 10px !important;
+    text-align: left !important
+  }
+  .element_241lq {
+    padding: 5px 25px 5px 25px !important
+  }
+  .element_241lq > div {
+    font-size: 10px !important;
+    text-align: left !important
+  }
+  .element_o59th {
+    padding: 10px 25px 10px 15px !important
+  }
+  .element_o59th > div {
+    font-size: 10px !important;
+    text-align: left !important
+  }
+  .element_jm1wp {
+    padding: 10px 25px 10px 25px !important
+  }
+  .element_jm1wp > div {
+    font-size: 10px !important;
+    text-align: left !important
+  }
+  .element_plnmr {
+    padding: 0px 25px 10px 25px !important
+  }
+  .element_plnmr > div {
+    font-size: 10px !important;
+    text-align: left !important
+  }
+  .element_4i12f {
+    padding: 10px 0px 0px 0px !important
+  }
+  .column_j4ove > table > tbody > tr > td {
+    padding: 0px 0px 0px 0px !important
+  }
+  .column_j4ove > div > table > tbody > tr > td {
+    padding: 0px 0px 0px 0px !important
+  }
+  .section_5p8cd > table > tbody > tr > td {
+    padding: 0px 0px 5px 0px !important
+  }
+  .section_5p8cd > div > table > tbody > tr > td {
+    padding: 0px 0px 5px 0px !important
+  }
+  .element_ccff9 {
+    text-align: center !important;
+    padding: 10px 25px 10px 25px !important
+  }
+  .element_ext3y > div {
+    font-size: 10px !important;
+    text-align: left !important
+  }
+  .element_ext3y {
+    padding: 10px 25px 10px 10px !important
+  }
+  .column_rlfbb > table > tbody > tr > td {
+    padding: 0px 0px 0px 0px !important
+  }
+  .column_rlfbb > div > table > tbody > tr > td {
+    padding: 0px 0px 0px 0px !important
+  }
+  .column_2142f > table > tbody > tr > td {
+    padding: 0px 0px 0px 0px !important
+  }
+  .column_2142f > div > table > tbody > tr > td {
+    padding: 0px 0px 0px 0px !important
+  }
+  .section_jdzy8 > table > tbody > tr > td {
+    padding: 0px 0px 0px 0px !important
+  }
+  .section_jdzy8 > div > table > tbody > tr > td {
+    padding: 0px 0px 0px 0px !important
+  }
+  .section_qe3dg > table > tbody > tr > td {
+    padding: 40px 140px 67px 0px !important
+  }
+  .section_qe3dg > div > table > tbody > tr > td {
+    padding: 67px 140px 67px 0px !important
+  }
+  .element_5wtng > div {
+    text-align: left !important;
+    font-size: 13px !important
+  }
+  .element_5wtng {
+    padding: 10px 25px 10px 25px !important
+  }
+  .column_642n7 > table > tbody > tr > td {
+    padding: 0px 0px 0px 0px !important
+  }
+  .column_642n7 > div > table > tbody > tr > td {
+    padding: 0px 0px 0px 0px !important
+  }
+  .element_d4bt4 {
+    padding: 10px 0px 0px 25px !important;
+    text-align: center !important
+  }
+  .column_xye16 > table > tbody > tr > td {
+    padding: 0px 0px 0px 0px !important
+  }
+  .column_xye16 > div > table > tbody > tr > td {
+    padding: 0px 0px 0px 0px !important
+  }
+  .element_zju3t {
+    padding: 10px 25px 10px 25px !important;
+    text-align: center !important
+  }
+  .column_6zzfa > table > tbody >tr > td {
+    padding: 0px 0px 0px 0px !important
+  }
+  .column_6zzfa > div > table >tbody > tr > td {
+    padding: 0px 0px 0px 0px !important
+  }
+  .element_tz5g2 {
+    padding: 10px 25px 10px 25px !important;
+    text-align: center !important
+  }
+  .element_9n3tq > table > tbody > tr > td {
+    padding: 20px 0px 5px 0px !important
+  }
+  .element_9n3tq > div > table > tbody > tr > td {
+    padding: 20px 0px 5px 0px !important
+  }
+}
+    </mj-style>
+  </mj-head>
+  <mj-body width="600px" background-color="#ffffff">
+    <!-- Wrapper -->
+    <mj-wrapper css-class="wrapper_ewmiv" padding="20px 0px">
+      <!-- Hero background with title -->
+      <mj-section css-class="section_blhq7" background-url="https://d936lhxp4lgiz.cloudfront.net/873e70d2274a831c42320b777e100e9dd74f0ea3/bg-1760607403292-1770358489191-1770366913367-1776398001082-1776501869027.png" background-size="contain" background-repeat="no-repeat" padding="90px 20px 111px 0px">
+        <mj-column width="100%">
+          <mj-text css-class="element_exh96" font-size="23px" line-height="1" padding="60px 270px 70px 25px" align="left" color="#000000">
+            Información médica y bibliografía de BIKTARVY<sup>®</sup>
+          </mj-text>
+        </mj-column>
+      </mj-section>
+
+      <!-- Salutation -->
+      <mj-section css-class="section_xbwur" padding="20px 0px">
+        <mj-column width="100%">
+          <mj-text css-class="element_nu5is" font-size="13px" line-height="15px" padding="10px 25px" align="left">
+            Estimado Dr./Dra {{accLname}}
+          </mj-text>
+        </mj-column>
+      </mj-section>
+
+      <!-- SECTION 1: Key claims -->
+      <mj-section css-class="section_claims" background-color="#ffffff" padding="0px 0px 0px 0px">
+        <mj-column width="100%">
+          <mj-text css-class="element_1i6px" font-size="14px" line-height="17px" font-weight="700" align="center" padding="5px 25px 20px 25px" color="#c00000">
+            <span style="color:#CF0A2C;">BIKTARVY<sup>®</sup>:</span> forgiveness* demostrada en ensayos clínicos de fase 3†<sup>1</sup>
+          </mj-text>
+        </mj-column>
+      </mj-section>
+
+      <!-- SECTION 2: Supporting claims -->
+      <!-- Supporting claim 1 -->
+      <mj-section css-class="section_related_content_single" background-color="#ffffff" padding="0px 0px 0px 0px">
+        <mj-column width="100%">
+          <mj-text css-class="element_4gb7l" font-size="12px" line-height="15px" padding="5px 25px" align="left">
+            O resistencia emergente al tratamiento con BIKTARVY<sup>®</sup> (n=1306) en estudios clínicos doble ciego, controlados con placebo, en participantes naïve al tratamiento (1489, 1490, 4458) o virológicamente suprimidos (1844 y 4030)†‡§<sup>1</sup>
+          </mj-text>
+        </mj-column>
+      </mj-section>
+
+      <!-- Supporting claim 2 -->
+      <mj-section css-class="section_claims" background-color="#ffffff" padding="0px 0px 0px 0px">
+        <mj-column width="100%">
+          <mj-text css-class="element_44vhp" background-color="#CF0A2C" font-size="14px" line-height="17px" font-weight="700" align="center" padding="5px 25px" color="#edebe3">
+            BIKTARVY<sup>®</sup> mantuvo una mayor supresión virológica hasta la semana 144 en participantes naïve al tratamiento con adherencia &lt;85% frente a regímenes de DTG + 2 ITIN‡ (p=0,03)+<sup>1</sup>
+          </mj-text>
+        </mj-column>
+      </mj-section>
+
+      <!-- SECTION 3: Reusable texts -->
+      <!-- Reusable_texts element -->
+      <mj-section css-class="section_related_content_single" background-color="#ffffff" padding="0px 0px 0px 0px">
+        <mj-column width="100%">
+          <mj-text css-class="element_ml684" font-size="12px" line-height="15px" padding="5px 25px" align="left">
+            Eficacia (HIV &lt;50 copias/mL) de BIKTARVY<sup>®</sup> vs regímenes de DTG + 2 ITIN estratificada por nivel de adherencia en un análisis retrospectivo combinado de los estudios 1489 y 1490.
+          </mj-text>
+        </mj-column>
+      </mj-section>
+
+      <!-- Reusable_text main -->
+      <mj-section background-color="#ffffff" padding="0px 0px 0px 0px">
+        <mj-column width="100%">
+          <mj-text font-size="12px" line-height="15px" padding="5px 25px" align="left">
+            O resistencia emergente al tratamiento con BIKTARVY<sup>®</sup> (n=1306) en estudios clínicos doble ciego, controlados con placebo, en participantes naïve al tratamiento (1489, 1490, 4458) o virológicamente suprimidos (1844 y 4030)†‡§<sup>1</sup><br />
+            BIKTARVY<sup>®</sup> es un comprimido único a tomar una vez al día.<sup>1,2</sup>
+          </mj-text>
+        </mj-column>
+      </mj-section>
+
+      <!-- SECTION 4: Components -->
+      <!-- Component 1: figure (full-width image) -->
+      <mj-section css-class="section_image" background-color="#ffffff" padding="0px 0px 0px 0px">
+        <mj-column width="100%">
+          <mj-image css-class="element_djnol" padding="10px 25px" width="550px" src="https://icb-asset-store-s3.s3.amazonaws.com/ncci-semanticmesh-elements/component_images/0d113eb0-10c9-4843-b482-7ceedde4438a_page_31_comp3.png?AWSAccessKeyId=AKIAW3MEFFJK4ERS4VEG&amp;Signature=fQkRQZY1lqhAMRrjZQo1mMDXYGY%3D&amp;Expires=1782814674" alt="BIKTARVY bictegravir 50mg/emtricitabine 200mg/tenofovir alafenamide 25mg comprimidos. Tres formas de pirámide invertida apiladas (roja, turquesa y azul oscuro) formando un símbolo de crecimiento." />
+        </mj-column>
+      </mj-section>
+
+      <!-- Component 2: logo type -> 2-column layout 70/30 -->
+      <mj-section background-color="#ffffff" padding="0px 0px 0px 0px">
+        <mj-column width="70%">
+          <mj-text font-size="12px" line-height="15px" padding="10px 25px" align="left">
+            Eficacia (HIV &lt;50 copias/mL) de BIKTARVY<sup>®</sup> vs regímenes de DTG + 2 ITIN estratificada por nivel de adherencia en un análisis retrospectivo combinado de los estudios 1489 y 1490. Análisis de participantes (%) según categoría de adherencia y régimen de tratamiento.
+          </mj-text>
+        </mj-column>
+        <mj-column width="30%">
+          <mj-image padding="10px 25px" width="150px" src="https://icb-asset-store-s3.s3.amazonaws.com/ncci-semanticmesh-elements/component_images/85a36fb9-4938-401b-b18c-91ee0d26fbd2_page_31_comp2.png?AWSAccessKeyId=AKIAW3MEFFJK4ERS4VEG&amp;Signature=dQvYaIrWH3juZGq3b8ohKYvtiSY%3D&amp;Expires=1782814674" alt="Gráfico de barras: eficacia (HIV &lt;50 copias/mL) de BIKTARVY® vs regímenes de DTG + 2 ITIN estratificada por nivel de adherencia." />
+        </mj-column>
+      </mj-section>
+
+      <!-- CTA button (kept from template, generic) -->
+      <mj-section background-color="#ffffff" padding="20px 0px">
+        <mj-column width="100%">
+          <mj-button css-class="element_b8emw" padding="10px 24px 30px 24px" font-size="13px" border-radius="3px" href="https://www.test.com">
+            Learn More
+          </mj-button>
+        </mj-column>
+      </mj-section>
+
+      <!-- Divider -->
+      <mj-section css-class="section_39u7a" padding="0px 0px 0px 0px">
+        <mj-column width="100%">
+          <mj-divider css-class="element_939gd" border-width="2px" border-color="#cf0a2b" padding="0px 0px 0px 0px" />
+        </mj-column>
+      </mj-section>
+
+      <!-- Logos desktop (hideOnMobile) -->
+      <mj-section css-class="hideOnMobile" padding="20px 0px 5px 0px">
+        <mj-column width="33.33%">
+        </mj-column>
+        <mj-column css-class="column_ni5uj" width="33.33%">
+          <mj-image css-class="element_ulc0k" padding="10px 25px" width="149px" src="https://d936lhxp4lgiz.cloudfront.net/873e70d2274a831c42320b777e100e9dd74f0ea3/70af4d47b795_78e7639f6139_ae1ab5ee8b53_biktarvy_logo.png" alt="Logo BIKTARVY" />
+        </mj-column>
+        <mj-column css-class="column_ltwte" width="33.33%">
+          <mj-image css-class="element_3s1ig" padding="10px 25px" width="149px" src="https://d936lhxp4lgiz.cloudfront.net/873e70d2274a831c42320b777e100e9dd74f0ea3/84c8e4925344_d4e7c662e705_028ad8eed8a2_050793a13eec_download.png" alt="Icono descarga" />
+        </mj-column>
+      </mj-section>
+
+      <!-- Logos mobile (hideOnDesktop) -->
+      <mj-section css-class="hideOnDesktop" padding="20px 0px 5px 0px">
+        <mj-column width="50%">
+          <mj-image css-class="element_zju3t" padding="10px 25px" width="250px" src="https://d936lhxp4lgiz.cloudfront.net/873e70d2274a831c42320b777e100e9dd74f0ea3/70af4d47b795_78e7639f6139_ae1ab5ee8b53_biktarvy_logo.png" alt="Logo BIKTARVY" />
+        </mj-column>
+        <mj-column css-class="column_xye16" width="50%">
+          <mj-image css-class="element_tz5g2" padding="10px 25px" width="250px" src="https://d936lhxp4lgiz.cloudfront.net/873e70d2274a831c42320b777e100e9dd74f0ea3/84c8e4925344_d4e7c662e705_028ad8eed8a2_050793a13eec_download.png" alt="Icono descarga" />
+        </mj-column>
+      </mj-section>
+
+      <!-- Gilead Pro banner -->
+      <mj-section css-class="section_ql7jc" padding="10px 0px 10px 0px">
+        <mj-column width="100%">
+          <mj-image css-class="element_uhz55" padding="10px 25px" width="550px" src="https://d936lhxp4lgiz.cloudfront.net/873e70d2274a831c42320b777e100e9dd74f0ea3/1bc1b12caa4f_19df42e3c070_89b901d5e902_gilead_pro.png" alt="Gilead Pro" />
+        </mj-column>
+      </mj-section>
+
+      <!-- Footnotes -->
+      <mj-section padding="5px 0px 5px 0px">
+        <mj-column width="100%">
+          <mj-text font-size="10px" line-height="13px" padding="5px 25px" align="left" color="#707070">
+            <b></b><sup>*</sup> Forgiveness se define como la capacidad de un régimen determinado para lograr y mantener la supresión virológica a pesar de una adherencia imperfecta.<br />
+            <sup>†</sup> Un análisis retrospectivo evaluó la adherencia al tratamiento y su efecto sobre los resultados virológicos en estudios clínicos doble ciego, controlados con placebo, en participantes naïve al tratamiento (1489, 1490, 4458) o virológicamente suprimidos (1844 y 4030). Los participantes con ≥1 frasco de comprimidos devuelto y ≥1 determinación de HIV-1 RNA en tratamiento se incluyeron en el análisis. La adherencia se midió como el número de comprimidos tomados dividido por el número de comprimidos prescritos. La evaluación se limitó a los frascos devueltos.<br />
+            <sup>‡</sup> Los regímenes de DTG + 2 ITIN incluyeron: Estudio 1489, ABC/3TC/DTG (n=314) y Estudio 1490, DTG + FTC/TAF (n=323).
+          </mj-text>
+        </mj-column>
+      </mj-section>
+
+      <!-- Glossary -->
+      <mj-section padding="5px 0px 5px 0px">
+        <mj-column width="100%">
+          <mj-text font-size="10px" line-height="13px" padding="5px 25px" align="left" color="#707070">
+            <b>Glosario:</b> 3TC, lamivudina; ABC, abacavir; DTG, dolutegravir; ITIN (NRTI), inhibidor nucleósido de la transcriptasa inversa; BIC, bictegravir; FTC, emtricitabina; TAF, fumarato de tenofovir alafenamida.
+          </mj-text>
+        </mj-column>
+      </mj-section>
+
+      <!-- References -->
+      <mj-section padding="5px 0px 5px 0px">
+        <mj-column width="100%">
+          <mj-text font-size="10px" line-height="13px" padding="5px 25px" align="left" color="#707070">
+            <b>Bibliografía:</b><br />
+            1. Andreatta K, et al. Infectious Diseases (ID) Week 2023; 11-15 October; Boston, MA.
+          </mj-text>
+        </mj-column>
+      </mj-section>
+
+      <!-- Gilead logo -->
+      <mj-section css-class="section_3uqss" padding="10px 0px 10px 0px">
+        <mj-column width="100%">
+          <mj-image css-class="element_0z5fb" padding="10px 25px" width="120px" src="https://d936lhxp4lgiz.cloudfront.net/873e70d2274a831c42320b777e100e9dd74f0ea3/34f28675a572_588f5d96092d_858ffba93ad3_gilead_logo.png" alt="Gilead" />
+        </mj-column>
+      </mj-section>
+
+      <!-- Grey box with standard template info (kept but generic, no new clinical content) -->
+      <mj-section css-class="section_jdzy8" background-color="#e4e4e4" padding="0px 0px 0px 0px">
+        <mj-column width="100%">
+          <mj-text css-class="element_qkqn9" background-color="#e4e4e4" font-size="10px" line-height="15px" padding="15px 25px 5px 25px" align="left" color="#000000">
+            Ficha técnica de BIKTARVY<sup>®</sup>. Disponible en: <a href="https://ftgileadspain.com/filesRepositorio/3/Biktarvy_FT_publicidad.pdf" target="_blank" class="blueLink"><font color="#000000">https://ftgileadspain.com/filesRepositorio/3/Biktarvy_FT_publicidad.pdf</font></a>
+          </mj-text>
+          <mj-text css-class="element_fpeor" background-color="#e4e4e4" font-size="10px" line-height="15px" padding="5px 25px" align="left" color="#000000">
+            ES-BVY-XXXX Abril 2026
+          </mj-text>
+          <mj-text css-class="element_241lq" background-color="#e4e4e4" font-size="10px" line-height="15px" padding="5px 25px" align="left" color="#000000">
+            SERVICIO DE INFORMACIÓN MÉDICA: Teléfono y correo electrónico disponibles para consultas médicas: <a href="mailto:InformacionMedica@gilead.com" target="_blank" class="blueLink"><font color="#000000">InformacionMedica@gilead.com</font></a>
+          </mj-text>
+        </mj-column>
+      </mj-section>
+
+      <!-- Pharmacovigilance bar -->
+      <mj-section css-class="section_5p8cd" background-color="#e4e4e4" padding="0px 0px 5px 0px">
+        <mj-column css-class="column_rlfbb" width="20%">
+          <mj-image css-class="element_d4bt4" padding="10px 15px 0px 15px" width="59px" src="https://d936lhxp4lgiz.cloudfront.net/873e70d2274a831c42320b777e100e9dd74f0ea3/c89966fe2a64_0c1df1766ca1_af0b5d88ea22_barcode.gif" alt="Código de barras" />
+        </mj-column>
+        <mj-column css-class="column_2142f" width="80%">
+          <mj-text css-class="element_ext3y" font-size="10px" line-height="15px" padding="10px 10px 10px 10px" align="left" color="#000000">
+            Para comunicar sospechas de reacciones adversas, consulte los canales habituales o visite <a href="https://www.gilead.es" target="_blank" class="blueLink"><font color="#000000">www.gilead.es</font></a> o <a href="https://www.gileadpro.es/es-es/farmacovigilancia" target="_blank" class="blueLink"><font color="#170101">GileadPro</font></a>.
+          </mj-text>
+        </mj-column>
+      </mj-section>
+
+      <!-- Legal / data protection block -->
+      <mj-section css-class="section_o8z0g" background-color="#edebe3" padding="0px 0px 0px 0px">
+        <mj-column css-class="column_j4ove" width="100%">
+          <mj-text css-class="element_jm1wp" background-color="#e4e4e4" font-size="10px" line-height="15px" padding="10px 25px" align="left" color="#000000">
+            Este correo electrónico ha sido enviado de acuerdo con la normativa vigente de protección de datos. Para cualquier consulta relacionada con la protección de datos, puede contactar con: <a href="mailto:protecciondatos.spain@gilead.com" target="_blank" class="blueLink"><font color="#000000">protecciondatos.spain@gilead.com</font></a>. En caso necesario, también puede dirigirse a la Agencia Española de Protección de Datos (<a href="https://www.aepd.es" target="_blank" class="blueLink"><font color="#000000">www.aepd.es</font></a>).
+          </mj-text>
+          <mj-text css-class="element_plnmr" background-color="#e4e4e4" font-size="10px" line-height="15px" padding="0px 25px 10px 25px" align="left" color="#000000">
+            Este mensaje y cualquier documento adjunto son confidenciales y dirigidos exclusivamente a su destinatario. Si usted no es el destinatario previsto, por favor notifíquelo al remitente y elimine este mensaje.
+          </mj-text>
+          <mj-divider css-class="element_4i12f" border-width="4px" border-color="#e00707" padding="10px 0px 0px 0px" />
+        </mj-column>
+      </mj-section>
+    </mj-wrapper>
+  </mj-body>
+</mjml>
