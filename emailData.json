@@ -15,7 +15,7 @@
         "component_type": "figure",
         "content": "BIKTARVY bictegravir 50mg/emtricitabine 200mg/ tenofovir alafenamide 25mg tablets Three inverted pyramid shapes are stacked on top of each other, with the largest red, the middle teal, and the smallest dark blue, forming a stylized upward-pointing arrow or growth symbol",
         "id": "52b3322b-6dd7-42b1-af8a-4753a6b9e09e",
-        "image_url": "https://icb-asset-store-s3.s3.amazonaws.com/ncci-semanticmesh-elements/component_images/0d113eb0-10c9-4843-b482-7ceedde4438a_page_31_comp3.png?AWSAccessKeyId=AKIAW3MEFFJK4ERS4VEG&Signature=fQkRQZY1lqhAMRrjZQo1mMDXYGY%3D&Expires=1782814674",
+        "image_url": "https://icb-asset-store-s3.s3.amazonaws.com/ncci-semanticmesh-elements/component_images/0d113eb0-10c9-4843-b482-7ceedde4438a_page_31_comp3.png?AWSAccessKeyId=AKIAW3MEFFJK4ERS4VEG&Signature=wWaULdyyM04IOaw1TjYAD50Rn%2F0%3D&Expires=1784553202",
         "name": "BIKTARVY bictegravir 50mg/emtricitabine 200mg/ tenofovir alafenamide 25mg tablets Three inverted pyr",
         "type": "Component"
       },
@@ -30,7 +30,7 @@
         "component_type": "logo",
         "content": "Bar chart: Efficacy (HIV <50 copies/mL) of BIKTARVY® vs DTG + 2 NRTI regimens stratified by adherence level in a pooled, retrospective analysis of 1489 and 1490+ Y-axis: Participants (%) X-axis: Adherence category and treatment regimen Data Series: BIKTARVY® (n=623) - Red bars - High (adherence ≥95%, n=436): 99% - Intermediate (adherence ≥85-<95%, n=149): 99% - Low (adherence <85%, n=38): 97% DTG + 2 NRTIs‡ (n=637) - Dark gray bars (Week 144) - High (adherence ≥95%, n=436): 98% - Intermediate (adherence ≥85-<95%, n=149): 96% - Low (adherence <85%, n=38): 82% P-values: - Between BIKTARVY® High and Intermediate adherence: p=0.45 - Between BIKTARVY® Intermediate and Low adherence: p=0.50 - Between DTG + 2 NRTIs High and Intermediate adherence: p<0.0001 - Between DTG + 2 NRTIs Intermediate and Low adherence: p=0.005",
         "id": "25c5ce19-9191-469d-8adf-22d2ebbf0b4e",
-        "image_url": "https://icb-asset-store-s3.s3.amazonaws.com/ncci-semanticmesh-elements/component_images/85a36fb9-4938-401b-b18c-91ee0d26fbd2_page_31_comp2.png?AWSAccessKeyId=AKIAW3MEFFJK4ERS4VEG&Signature=dQvYaIrWH3juZGq3b8ohKYvtiSY%3D&Expires=1782814674",
+        "image_url": "https://icb-asset-store-s3.s3.amazonaws.com/ncci-semanticmesh-elements/component_images/85a36fb9-4938-401b-b18c-91ee0d26fbd2_page_31_comp2.png?AWSAccessKeyId=AKIAW3MEFFJK4ERS4VEG&Signature=V6nUcIVX2zn98cu7nq1W0PjQbYE%3D&Expires=1784553202",
         "name": "Bar chart: Efficacy (HIV <50 copies/mL) of BIKTARVY® vs DTG + 2 NRTI regimens stratified by adherenc",
         "type": "Component"
       }
@@ -97,7 +97,7 @@
         "type": "ReusableText"
       }
     ],
-    "similarity": 0.698410514780689,
+    "similarity": 0.6922185820082433,
     "supporting_claims": [
       {
         "content": "O treatment-emergent resistance with BIKTARVY® (n=1306) Across double-blind, placebo-controlled clinical studies in treatment-naïve (1489, 1490, 4458) or virologically suppressed (1844 and 4030) participants†‡§1",

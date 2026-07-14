@@ -40,6 +40,7 @@ You can run the generator directly from your terminal:
 *   **Specify a custom data source**:
     ```bash
     node src/cli.js --template table_2_design.html --data emailData.json
+    node src/cli.js --template ProjectID_00707.html --data emailData.json
     ```
 
 Generated files will be saved in the `output/` directory (e.g. `output/table_2_design_69cce96162b02acf0ceba2ab.mjml` and `.html`).

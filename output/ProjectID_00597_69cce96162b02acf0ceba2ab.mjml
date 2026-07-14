@@ -2,10 +2,10 @@
   <mj-head>
     <mj-attributes>
       <mj-all font-family="Arial" />
-      <mj-text font-family="Arial" color="#000000" />
-      <mj-button background-color="#CF0A2C" color="#ffffff" font-family="Arial" />
+      <mj-text font-family="Arial" />
+      <mj-button font-family="Arial" />
     </mj-attributes>
-    <mj-style inline="inline">
+    <mj-style>
 #outlook a { padding:0; }
 body { margin:0;padding:0;-webkit-text-size-adjust:100%;-ms-text-size-adjust:100%; }
 table, td { border-collapse:collapse;mso-table-lspace:0pt;mso-table-rspace:0pt; }
@@ -330,220 +330,217 @@ img { box-sizing: border-box; }
     </mj-style>
   </mj-head>
   <mj-body width="600px" background-color="#ffffff">
-    <!-- Preheader (kept generic, no new content) -->
-    <mj-section padding="0px 0px 0px 0px">
+    <!-- Preheader -->
+    <mj-section padding="0px 0px">
       <mj-column>
-        <mj-text font-size="1px" color="#ffffff" line-height="1px" padding="0px 0px 0px 0px">
-          &nbsp;
+        <mj-text font-size="1px" line-height="1px" color="#ffffff" padding="0px 0px">
+          Descubra datos clínicos clave sobre BIKTARVY® y la adherencia en PVIH.
         </mj-text>
       </mj-column>
     </mj-section>
 
-    <!-- Wrapper main -->
-    <!-- Hero background section -->
-    <mj-section css-class="section_blhq7" padding="20px 0px 20px 0px" background-url="https://d936lhxp4lgiz.cloudfront.net/873e70d2274a831c42320b777e100e9dd74f0ea3/bg-1760607403292-1770358489191-1770366913367-1776398001082-1776501869027.png" background-size="contain" background-repeat="no-repeat">
-      <mj-column width="100%">
-        <mj-text css-class="element_exh96" align="left" font-size="23px" line-height="1" padding="60px 270px 70px 25px" color="#000000">
-          Información médica y bibliografía de BIKTARVY<sup>®</sup>
-        </mj-text>
-      </mj-column>
-    </mj-section>
+    <!-- Wrapper -->
+    <mj-wrapper css-class="wrapper_ewmiv" padding="20px 0px">
+      <!-- Hero background section -->
+      <mj-section css-class="section_blhq7" background-url="https://d936lhxp4lgiz.cloudfront.net/873e70d2274a831c42320b777e100e9dd74f0ea3/bg-1760607403292-1770358489191-1770366913367-1776398001082-1776501869027.png" background-size="contain" background-repeat="no-repeat" padding="90px 20px 111px 0px">
+        <mj-column width="100%">
+          <mj-text css-class="element_exh96" font-size="23px" line-height="1" color="#000000" padding="60px 270px 70px 25px">
+            Información médica y bibliografía de BIKTARVY<sup>®</sup>
+          </mj-text>
+        </mj-column>
+      </mj-section>
 
-    <!-- Salutation -->
-    <mj-section css-class="section_xbwur" padding="20px 0px 20px 0px">
-      <mj-column width="100%">
-        <mj-text css-class="element_nu5is" align="left" font-size="13px" line-height="15px" padding="10px 25px 10px 25px">
-          Estimado Dr./Dra {{accLname}}
-        </mj-text>
-      </mj-column>
-    </mj-section>
+      <!-- Salutation -->
+      <mj-section css-class="section_xbwur" padding="20px 0px">
+        <mj-column width="100%">
+          <mj-text css-class="element_nu5is" font-size="13px" line-height="15px" color="#000000" padding="10px 25px">
+            Estimado Dr./Dra {{accLname}}
+          </mj-text>
+        </mj-column>
+      </mj-section>
 
-    <!-- Section 1: Key claims -->
-    <mj-section css-class="section_claims" padding="0px 0px 0px 0px">
-      <mj-column width="100%">
-        <mj-text css-class="element_896ht" align="center" font-size="14px" font-weight="700" line-height="17px" padding="5px 25px 20px 25px" color="#c00000">
-          <span style="color:#CF0A2C;">BIKTARVY<sup>®</sup></span>: forgiveness* demostrado en ensayos clínicos de fase 3†1
-        </mj-text>
-      </mj-column>
-    </mj-section>
+      <!-- SECTION 1: Key claims -->
+      <mj-section css-class="section_claims" padding="0px 0px">
+        <mj-column width="100%">
+          <mj-text css-class="element_896ht" font-size="14px" font-weight="700" line-height="17px" align="center" color="#c00000" padding="5px 25px 20px 25px">
+            <span style="color:#CF0A2C;">BIKTARVY<sup>®</sup>:</span> forgiveness* demostrado en ensayos clínicos de fase 3†<sup>1</sup>
+          </mj-text>
+        </mj-column>
+      </mj-section>
 
-    <!-- Section 2: Supporting claims -->
-    <mj-section css-class="section_claims" padding="0px 0px 0px 0px">
-      <mj-column width="100%">
-        <mj-text css-class="element_m5ma9" align="left" font-size="12px" line-height="14px" padding="5px 25px 5px 25px" color="#000000">
-          O ausencia de resistencia emergente al tratamiento con BIKTARVY<sup>®</sup> (n=1306) en estudios clínicos doble ciego y controlados con placebo en participantes naïve al tratamiento (1489, 1490, 4458) o con supresión virológica (1844 y 4030)†‡§1
-        </mj-text>
-      </mj-column>
-    </mj-section>
+      <!-- SECTION 2: Supporting claims -->
+      <mj-section css-class="section_related_content_single" padding="0px 0px">
+        <mj-column width="100%">
+          <mj-text css-class="element_cu1ko" font-size="12px" line-height="15px" color="#000000" padding="5px 25px">
+            <span style="color:#CF0A2C;">0 aparición de resistencias emergentes al tratamiento con BIKTARVY<sup>®</sup> (n=1306)</span> en estudios clínicos doble ciego, controlados con placebo, en participantes naïve al tratamiento (1489, 1490, 4458) o con supresión virológica (1844 y 4030)†‡§<sup>1</sup>
+          </mj-text>
+        </mj-column>
+      </mj-section>
 
-    <mj-section css-class="section_claims" padding="0px 0px 0px 0px">
-      <mj-column width="100%">
-        <mj-text css-class="element_1a1br" align="center" font-size="14px" font-weight="700" line-height="17px" padding="5px 25px 20px 25px" color="#c00000">
-          BIKTARVY<sup>®</sup> mantuvo una mayor supresión virológica hasta la semana 144 en participantes naïve al tratamiento con adherencia &lt;85% frente a regímenes de DTG + 2 ITIN‡ (p=0,03)+1
-        </mj-text>
-      </mj-column>
-    </mj-section>
+      <mj-section css-class="section_related_content_single" padding="0px 0px">
+        <mj-column width="100%">
+          <mj-text css-class="element_ogm3e" font-size="12px" line-height="15px" color="#000000" padding="5px 25px">
+            BIKTARVY<sup>®</sup> mantuvo una mayor supresión virológica hasta la semana 144 en participantes naïve al tratamiento con adherencia &lt;85% frente a regímenes con DTG + 2 ITIN‡ (p=0,03)+<sup>1</sup>
+          </mj-text>
+        </mj-column>
+      </mj-section>
 
-    <!-- Section 3: Reusable texts -->
-    <mj-section css-class="section_related_content_single" padding="0px 0px 0px 0px">
-      <mj-column width="100%">
-        <mj-text css-class="element_ogm3e" align="left" font-size="12px" line-height="15px" padding="5px 25px 5px 25px" color="#000000">
-          Eficacia (VIH &lt;50 copias/mL) de BIKTARVY<sup>®</sup> frente a regímenes de DTG + 2 ITIN estratificada por nivel de adherencia en un análisis retrospectivo combinado de los estudios 1489 y 1490
-        </mj-text>
-      </mj-column>
-    </mj-section>
+      <!-- SECTION 3: Reusable texts -->
+      <mj-section css-class="section_claims" padding="0px 0px">
+        <mj-column width="100%">
+          <mj-text css-class="element_m5ma9" font-size="12px" font-weight="400" line-height="14px" color="#000000" padding="5px 25px">
+            <span style="color:#CF0A2C;">Eficacia (VIH &lt;50 copias/mL) de BIKTARVY<sup>®</sup> vs regímenes con DTG + 2 ITIN estratificada por nivel de adherencia</span> en un análisis retrospectivo combinado de los estudios 1489 y 1490.<sup>1</sup>
+          </mj-text>
+        </mj-column>
+      </mj-section>
 
-    <mj-section css-class="section_related_content_single" padding="0px 0px 0px 0px">
-      <mj-column width="100%">
-        <mj-text css-class="element_ayizn" align="left" font-size="12px" line-height="15px" padding="5px 25px 5px 25px" color="#000000">
-          O ausencia de resistencia emergente al tratamiento con BIKTARVY<sup>®</sup> (n=1306) en estudios clínicos doble ciego y controlados con placebo en participantes naïve al tratamiento (1489, 1490, 4458) o con supresión virológica (1844 y 4030)†‡§1<br/>
-          BIKTARVY<sup>®</sup> es un comprimido que se administra una vez al día.¹²
-        </mj-text>
-      </mj-column>
-    </mj-section>
+      <mj-section css-class="section_claims" padding="0px 0px">
+        <mj-column width="100%">
+          <mj-text css-class="element_1w4ue" font-size="14px" font-weight="700" line-height="17px" align="center" color="#c00000" padding="5px 25px 20px 25px">
+            0 aparición de resistencias emergentes al tratamiento con BIKTARVY<sup>®</sup> (n=1306) en estudios doble ciego, controlados con placebo, en participantes naïve o con supresión virológica†‡§<sup>1</sup><br />
+            BIKTARVY<sup>®</sup> es un comprimido único, una vez al día.<sup>1,2</sup>
+          </mj-text>
+        </mj-column>
+      </mj-section>
 
-    <!-- Section 4: Components -->
-    <!-- Component 1: figure (full-width image) -->
-    <mj-section css-class="section_image" padding="20px 0px 0px 0px">
-      <mj-column width="100%">
-        <mj-image css-class="element_r3bke" padding="10px 25px" width="550px" src="https://icb-asset-store-s3.s3.amazonaws.com/ncci-semanticmesh-elements/component_images/0d113eb0-10c9-4843-b482-7ceedde4438a_page_31_comp3.png?AWSAccessKeyId=AKIAW3MEFFJK4ERS4VEG&amp;Signature=fQkRQZY1lqhAMRrjZQo1mMDXYGY%3D&amp;Expires=1782814674" alt="BIKTARVY bictegravir 50mg/emtricitabine 200mg/ tenofovir alafenamide 25mg tablets. Three inverted pyramid shapes are stacked on top of each other, with the largest red, the middle teal, and the smallest dark blue, forming a stylized upward-pointing arrow or growth symbol" />
-      </mj-column>
-    </mj-section>
+      <!-- SECTION 4: Components -->
 
-    <!-- Component 2: logo-type content in 70/30 layout -->
-    <mj-section css-class="section_g2xx8" padding="20px 0px 20px 0px">
-      <mj-column width="70%">
-        <mj-text css-class="element_o59th" align="left" font-size="12px" line-height="15px" padding="10px 25px 10px 25px" color="#000000">
-          Eficacia (VIH &lt;50 copias/mL) de BIKTARVY<sup>®</sup> frente a regímenes de DTG + 2 ITIN estratificada por nivel de adherencia en un análisis retrospectivo combinado de los estudios 1489 y 1490.
-        </mj-text>
-      </mj-column>
-      <mj-column width="30%">
-        <mj-image css-class="element_5osz3" padding="10px 25px" width="150px" src="https://icb-asset-store-s3.s3.amazonaws.com/ncci-semanticmesh-elements/component_images/85a36fb9-4938-401b-b18c-91ee0d26fbd2_page_31_comp2.png?AWSAccessKeyId=AKIAW3MEFFJK4ERS4VEG&amp;Signature=dQvYaIrWH3juZGq3b8ohKYvtiSY%3D&amp;Expires=1782814674" alt="Bar chart: Efficacy (HIV &lt;50 copies/mL) of BIKTARVY® vs DTG + 2 NRTI regimens stratified by adherence level in a pooled, retrospective analysis of 1489 and 1490. Y-axis: Participants (%). X-axis: Adherence category and treatment regimen. Data series: BIKTARVY® and DTG + 2 NRTIs with corresponding percentages and p-values." />
-      </mj-column>
-    </mj-section>
+      <!-- Component 1: figure (BIKTARVY tablets / pyramids) -->
+      <mj-section css-class="section_image" padding="0px 0px">
+        <mj-column width="100%">
+          <mj-image css-class="element_r3bke" padding="10px 25px" src="https://icb-asset-store-s3.s3.amazonaws.com/ncci-semanticmesh-elements/component_images/0d113eb0-10c9-4843-b482-7ceedde4438a_page_31_comp3.png?AWSAccessKeyId=AKIAW3MEFFJK4ERS4VEG&amp;Signature=wWaULdyyM04IOaw1TjYAD50Rn%2F0%3D&amp;Expires=1784553202" alt="BIKTARVY bictegravir 50mg/emtricitabine 200mg/ tenofovir alafenamide 25mg tablets. Tres pirámides invertidas apiladas (roja, turquesa y azul oscuro) formando una flecha ascendente estilizada." width="550px" />
+        </mj-column>
+      </mj-section>
 
-    <!-- CTA button (kept from template, no new text) -->
-    <mj-section padding="20px 0px 20px 0px">
-      <mj-column width="100%">
-        <mj-button css-class="element_b8emw" background-color="#CF0A2C" color="#ffffff" font-size="13px" border-radius="3px" padding="10px 24px 30px 24px" href="https://www.test.com">
-          Learn More
-        </mj-button>
-      </mj-column>
-    </mj-section>
+      <!-- Component 2: bar chart (efficacy by adherence) -->
+      <mj-section css-class="section_image" padding="0px 0px">
+        <mj-column width="100%">
+          <mj-image css-class="element_5osz3" padding="10px 25px" src="https://icb-asset-store-s3.s3.amazonaws.com/ncci-semanticmesh-elements/component_images/85a36fb9-4938-401b-b18c-91ee0d26fbd2_page_31_comp2.png?AWSAccessKeyId=AKIAW3MEFFJK4ERS4VEG&amp;Signature=V6nUcIVX2zn98cu7nq1W0PjQbYE%3D&amp;Expires=1784553202" alt="Gráfico de barras: eficacia (VIH &lt;50 copias/mL) de BIKTARVY® vs regímenes con DTG + 2 ITIN estratificada por nivel de adherencia en un análisis retrospectivo combinado de 1489 y 1490. Eje Y: porcentaje de participantes. Eje X: categorías de adherencia y régimen de tratamiento. Serie BIKTARVY® (n=623), barras rojas: alta adherencia ≥95% (n=436) 99%; intermedia ≥85-&lt;95% (n=149) 99%; baja &lt;85% (n=38) 97%. Serie DTG + 2 ITIN (n=637), barras gris oscuro: alta adherencia ≥95% 98%; intermedia ≥85-&lt;95% 96%; baja &lt;85% 82%. p-valores: entre alta e intermedia con BIKTARVY® p=0,45; entre intermedia y baja con BIKTARVY® p=0,50; entre alta e intermedia con DTG + 2 ITIN p&lt;0,0001; entre intermedia y baja con DTG + 2 ITIN p=0,005." width="550px" />
+        </mj-column>
+      </mj-section>
 
-    <!-- Divider -->
-    <mj-section css-class="section_39u7a" padding="0px 0px 0px 0px">
-      <mj-column width="100%">
-        <mj-divider css-class="element_939gd" border-width="2px" border-color="#cf0a2b" padding="0px 0px 0px 0px" />
-      </mj-column>
-    </mj-section>
+      <!-- CTA button (kept from template, generic) -->
+      <mj-section padding="20px 0px">
+        <mj-column width="100%">
+          <mj-button css-class="element_b8emw" background-color="#CF0A2C" color="#ffffff" font-size="13px" border-radius="3px" href="https://www.test.com" padding="10px 24px 30px 24px">
+            Learn More
+          </mj-button>
+        </mj-column>
+      </mj-section>
 
-    <!-- Logos desktop -->
-    <mj-section css-class="hideOnMobile" padding="20px 0px 5px 0px">
-      <mj-column width="33.33%">
-        <mj-text font-size="0px" padding="10px 25px">
-          &nbsp;
-        </mj-text>
-      </mj-column>
-      <mj-column css-class="column_ni5uj" width="33.33%">
-        <mj-image css-class="element_ulc0k" padding="10px 25px" width="149px" src="https://d936lhxp4lgiz.cloudfront.net/873e70d2274a831c42320b777e100e9dd74f0ea3/70af4d47b795_78e7639f6139_ae1ab5ee8b53_biktarvy_logo.png" alt="BIKTARVY logo" />
-      </mj-column>
-      <mj-column css-class="column_ltwte" width="33.33%">
-        <mj-image css-class="element_3s1ig" padding="10px 25px" width="149px" src="https://d936lhxp4lgiz.cloudfront.net/873e70d2274a831c42320b777e100e9dd74f0ea3/84c8e4925344_d4e7c662e705_028ad8eed8a2_050793a13eec_download.png" alt="Download icon" />
-      </mj-column>
-    </mj-section>
+      <!-- Divider -->
+      <mj-section css-class="section_39u7a" padding="0px 0px">
+        <mj-column width="100%">
+          <mj-divider css-class="element_939gd" border-width="2px" border-style="solid" border-color="#cf0a2b" padding="0px 0px" />
+        </mj-column>
+      </mj-section>
 
-    <!-- Logos mobile -->
-    <mj-section css-class="hideOnDesktop" padding="20px 0px 5px 0px">
-      <mj-column width="50%">
-        <mj-image css-class="element_zju3t" padding="10px 25px" width="250px" src="https://d936lhxp4lgiz.cloudfront.net/873e70d2274a831c42320b777e100e9dd74f0ea3/70af4d47b795_78e7639f6139_ae1ab5ee8b53_biktarvy_logo.png" alt="BIKTARVY logo" />
-      </mj-column>
-      <mj-column css-class="column_xye16" width="50%">
-        <mj-image css-class="element_tz5g2" padding="10px 25px" width="250px" src="https://d936lhxp4lgiz.cloudfront.net/873e70d2274a831c42320b777e100e9dd74f0ea3/84c8e4925344_d4e7c662e705_028ad8eed8a2_050793a13eec_download.png" alt="Download icon" />
-      </mj-column>
-    </mj-section>
+      <!-- Logos desktop -->
+      <mj-section css-class="hideOnMobile" padding="20px 0px 5px 0px">
+        <mj-column width="33.33%">
+        </mj-column>
+        <mj-column css-class="column_ni5uj" width="33.33%">
+          <mj-image css-class="element_ulc0k" padding="10px 25px" src="https://d936lhxp4lgiz.cloudfront.net/873e70d2274a831c42320b777e100e9dd74f0ea3/70af4d47b795_78e7639f6139_ae1ab5ee8b53_biktarvy_logo.png" width="149px" />
+        </mj-column>
+        <mj-column css-class="column_ltwte" width="33.33%">
+          <mj-image css-class="element_3s1ig" padding="10px 25px" src="https://d936lhxp4lgiz.cloudfront.net/873e70d2274a831c42320b777e100e9dd74f0ea3/84c8e4925344_d4e7c662e705_028ad8eed8a2_050793a13eec_download.png" width="149px" />
+        </mj-column>
+      </mj-section>
 
-    <!-- Gilead Pro banner -->
-    <mj-section css-class="section_ql7jc" padding="10px 0px 10px 0px">
-      <mj-column width="100%">
-        <mj-image css-class="element_uhz55" padding="10px 25px" width="550px" src="https://d936lhxp4lgiz.cloudfront.net/873e70d2274a831c42320b777e100e9dd74f0ea3/1bc1b12caa4f_19df42e3c070_89b901d5e902_gilead_pro.png" alt="Gilead Pro" />
-      </mj-column>
-    </mj-section>
+      <!-- Logos mobile -->
+      <mj-section css-class="hideOnDesktop" padding="20px 0px 5px 0px">
+        <mj-column width="50%">
+          <mj-image css-class="element_zju3t" padding="10px 25px" src="https://d936lhxp4lgiz.cloudfront.net/873e70d2274a831c42320b777e100e9dd74f0ea3/70af4d47b795_78e7639f6139_ae1ab5ee8b53_biktarvy_logo.png" width="250px" />
+        </mj-column>
+        <mj-column css-class="column_xye16" width="50%">
+          <mj-image css-class="element_tz5g2" padding="10px 25px" src="https://d936lhxp4lgiz.cloudfront.net/873e70d2274a831c42320b777e100e9dd74f0ea3/84c8e4925344_d4e7c662e705_028ad8eed8a2_050793a13eec_download.png" width="250px" />
+        </mj-column>
+      </mj-section>
 
-    <!-- Footnotes -->
-    <mj-section padding="5px 0px 5px 0px">
-      <mj-column width="100%">
-        <mj-text font-size="10px" line-height="13px" color="#707070" padding="5px 25px 5px 25px">
-          <b></b>* Forgiveness se define como la capacidad de un régimen determinado para lograr y mantener la supresión virológica a pesar de una adherencia imperfecta.<br/><br/>
-          ‡ Los regímenes de DTG + 2 ITIN incluyeron: Estudio 1489, ABC/3TC/DTG (n=314) y Estudio 1490, DTG + FTC/TAF (n=323).<br/><br/>
-          † Un análisis retrospectivo evaluó la adherencia al tratamiento y su efecto sobre los resultados virológicos en estudios clínicos doble ciego y controlados con placebo en participantes naïve al tratamiento (1489, 1490, 4458) o con supresión virológica (1844 y 4030).¹ Se incluyeron en el análisis los participantes con ≥1 frasco de comprimidos devuelto y ≥1 determinación de ARN del VIH-1 durante el tratamiento.¹ La adherencia se midió como el número de comprimidos tomados dividido por el número de comprimidos prescritos. La evaluación se limitó a los frascos de comprimidos devueltos.¹
-        </mj-text>
-      </mj-column>
-    </mj-section>
+      <!-- Gilead Pro banner -->
+      <mj-section css-class="section_ql7jc" padding="10px 0px">
+        <mj-column width="100%">
+          <mj-image css-class="element_uhz55" padding="10px 25px" src="https://d936lhxp4lgiz.cloudfront.net/873e70d2274a831c42320b777e100e9dd74f0ea3/1bc1b12caa4f_19df42e3c070_89b901d5e902_gilead_pro.png" width="550px" />
+        </mj-column>
+      </mj-section>
 
-    <!-- Glossary -->
-    <mj-section padding="5px 0px 5px 0px">
-      <mj-column width="100%">
-        <mj-text font-size="10px" line-height="13px" color="#707070" padding="5px 25px 5px 25px">
-          <b>Glosario:</b> 3TC, lamivudina; ABC, abacavir; DTG, dolutegravir; ITIN (NRTI), inhibidor nucleósido de la transcriptasa inversa; BIC, bictegravir; FTC, emtricitabina; TAF, fumarato de tenofovir alafenamida.
-        </mj-text>
-      </mj-column>
-    </mj-section>
+      <!-- Footnotes -->
+      <mj-section padding="5px 0px">
+        <mj-column width="100%">
+          <mj-text font-size="10px" line-height="13px" color="#707070" padding="5px 25px">
+            <b>*</b> Forgiveness se define como la capacidad de un régimen determinado para lograr y mantener la supresión virológica a pesar de una adherencia imperfecta.<br /><br />
+            <b>†</b> Un análisis retrospectivo evaluó la adherencia al tratamiento y su efecto sobre los resultados virológicos en estudios clínicos doble ciego, controlados con placebo, en participantes naïve al tratamiento (1489, 1490, 4458) o con supresión virológica (1844 y 4030). Los participantes con ≥1 frasco de comprimidos devuelto y ≥1 determinación de ARN del VIH-1 durante el tratamiento se incluyeron en el análisis. La adherencia se midió como el número de comprimidos tomados dividido por el número de comprimidos prescritos. La evaluación se limitó a los frascos devueltos.<br /><br />
+            <b>‡</b> Los regímenes con DTG + 2 ITIN incluyeron: Estudio 1489, ABC/3TC/DTG (n=314) y Estudio 1490, DTG + FTC/TAF (n=323).
+          </mj-text>
+        </mj-column>
+      </mj-section>
 
-    <!-- References -->
-    <mj-section padding="5px 0px 5px 0px">
-      <mj-column width="100%">
-        <mj-text font-size="10px" line-height="13px" color="#707070" padding="5px 25px 5px 25px">
-          <b>BIBLIOGRAFÍA:</b> 1. Andreatta K, et al. Infectious Diseases (ID) Week 2023; 11-15 October; Boston, MA.
-        </mj-text>
-      </mj-column>
-    </mj-section>
+      <!-- Glossary -->
+      <mj-section padding="5px 0px">
+        <mj-column width="100%">
+          <mj-text font-size="10px" line-height="13px" color="#707070" padding="5px 25px">
+            <b>Glosario:</b> 3TC, lamivudina; ABC, abacavir; DTG, dolutegravir; ITIN (NRTI), inhibidor nucleósido de la transcriptasa inversa; BIC, bictegravir; FTC, emtricitabina; TAF, tenofovir alafenamida fumarato.
+          </mj-text>
+        </mj-column>
+      </mj-section>
 
-    <!-- Gilead logo -->
-    <mj-section css-class="section_3uqss" padding="10px 0px 10px 0px">
-      <mj-column width="100%">
-        <mj-image css-class="element_0z5fb" padding="10px 25px" width="120px" src="https://d936lhxp4lgiz.cloudfront.net/873e70d2274a831c42320b777e100e9dd74f0ea3/34f28675a572_588f5d96092d_858ffba93ad3_gilead_logo.png" alt="Gilead logo" />
-      </mj-column>
-    </mj-section>
+      <!-- References -->
+      <mj-section padding="5px 0px">
+        <mj-column width="100%">
+          <mj-text font-size="10px" line-height="13px" color="#707070" padding="5px 25px">
+            <b>Bibliografía:</b><br />
+            1. Andreatta K, et al. Infectious Diseases (ID) Week 2023; 11-15 October; Boston, MA.<br />
+            2. BIKTARVY<sup>®</sup> (BIC/FTC/TAF). Ficha técnica / Summary of Product Characteristics.
+          </mj-text>
+        </mj-column>
+      </mj-section>
 
-    <!-- Grey box footer (kept structural, no new content beyond template style) -->
-    <mj-section css-class="section_jdzy8" background-color="#e4e4e4" padding="0px 0px 0px 0px">
-      <mj-column width="100%">
-        <mj-text css-class="element_qkqn9" background-color="#e4e4e4" font-size="10px" line-height="15px" padding="15px 25px 5px 25px" color="#000000">
-          Ficha técnica de BIKTARVY<sup>®</sup>. Disponible en: <a href="https://ftgileadspain.com/filesRepositorio/3/Biktarvy_FT_publicidad.pdf" target="_blank" class="blueLink" style="cursor:pointer;color:#000000!important;display:inline-flex;"><font color="#000000">https://ftgileadspain.com/filesRepositorio/3/Biktarvy_FT_publicidad.pdf</font></a>
-        </mj-text>
-        <mj-text css-class="element_fpeor" background-color="#e4e4e4" font-size="10px" line-height="15px" padding="5px 25px 5px 25px" color="#000000">
-          ES-BVY-XXXX Abril 2026
-        </mj-text>
-        <mj-text css-class="element_241lq" background-color="#e4e4e4" font-size="10px" line-height="15px" padding="5px 25px 5px 25px" color="#000000">
-          SERVICIO DE INFORMACIÓN MÉDICA: Teléfono: 900 180 015. Correo electrónico: <a href="mailto:InformacionMedica@gilead.com" target="_blank" class="blueLink" style="cursor:pointer;color:#000000!important;display:inline-flex;"><font color="#000000">InformacionMedica@gilead.com</font></a>
-        </mj-text>
-      </mj-column>
-    </mj-section>
+      <!-- Gilead logo -->
+      <mj-section css-class="section_3uqss" padding="10px 0px">
+        <mj-column width="100%">
+          <mj-image css-class="element_0z5fb" padding="10px 25px" src="https://d936lhxp4lgiz.cloudfront.net/873e70d2274a831c42320b777e100e9dd74f0ea3/34f28675a572_588f5d96092d_858ffba93ad3_gilead_logo.png" width="120px" />
+        </mj-column>
+      </mj-section>
 
-    <!-- Pharmacovigilance barcode and text -->
-    <mj-section css-class="section_5p8cd" background-color="#e4e4e4" padding="0px 0px 5px 0px">
-      <mj-column css-class="column_rlfbb" width="20%">
-        <mj-image css-class="element_d4bt4" padding="10px 15px 0px 15px" width="59px" src="https://d936lhxp4lgiz.cloudfront.net/873e70d2274a831c42320b777e100e9dd74f0ea3/c89966fe2a64_0c1df1766ca1_af0b5d88ea22_barcode.gif" alt="Código de barras" />
-      </mj-column>
-      <mj-column css-class="column_2142f" width="80%">
-        <mj-text css-class="element_ext3y" font-size="10px" line-height="15px" padding="10px 10px 10px 10px" color="#000000">
-          Para comunicar sospechas de reacciones adversas, contacte con el Sistema Español de Farmacovigilancia de Medicamentos de Uso Humano (SEFV-H) a través de <a href="https://www.gilead.es" target="_blank" class="blueLink" style="cursor:pointer;display:inline-flex;color:#000000!important;"><font color="#000000">www.gilead.es</font></a> o a <a href="https://www.gileadpro.es/es-es/farmacovigilancia" target="_blank" class="blueLink" style="cursor:pointer;display:inline-flex;color:#170101!important;"><font color="#170101">GileadPro</font></a>.
-        </mj-text>
-      </mj-column>
-    </mj-section>
+      <!-- Legal / FT / contact block -->
+      <mj-section css-class="section_jdzy8" background-color="#e4e4e4" padding="0px 0px">
+        <mj-column width="100%">
+          <mj-text css-class="element_qkqn9" container-background-color="#e4e4e4" font-size="10px" line-height="15px" color="#000000" padding="15px 25px 5px 25px">
+            Ficha técnica de BIKTARVY<sup>®</sup>. Consulte la ficha técnica completa para información detallada de prescripción.
+          </mj-text>
+          <mj-text css-class="element_fpeor" container-background-color="#e4e4e4" font-size="10px" line-height="15px" color="#000000" padding="5px 25px">
+            ES-BVY-XXXX Abril 2026
+          </mj-text>
+          <mj-text css-class="element_241lq" container-background-color="#e4e4e4" font-size="10px" line-height="15px" color="#000000" padding="5px 25px">
+            SERVICIO DE INFORMACIÓN MÉDICA: Teléfono / correo electrónico según la práctica habitual local.
+          </mj-text>
+        </mj-column>
+      </mj-section>
 
-    <!-- Legal footer -->
-    <mj-section css-class="section_o8z0g" background-color="#edebe3" padding="0px 0px 0px 0px">
-      <mj-column css-class="column_j4ove" width="100%">
-        <mj-text css-class="element_jm1wp" background-color="#e4e4e4" font-size="10px" line-height="15px" padding="10px 25px 10px 25px" color="#000000">
-          Este correo electrónico ha sido enviado por Gilead Sciences, S.L.U. Si desea ejercer sus derechos de protección de datos, puede contactar con nosotros en <a href="mailto:protecciondatos.spain@gilead.com" target="_blank" class="blueLink" style="cursor:pointer;color:#000000!important;display:inline-flex;"><font color="#000000">protecciondatos.spain@gilead.com</font></a>. En caso de que usted se ponga en contacto con la Agencia Española de Protección de Datos, puede encontrar más información en <a href="https://www.aepd.es" target="_blank" class="blueLink" style="cursor:pointer;color:#000000!important;display:inline-flex;"><font color="#000000">www.aepd.es</font></a>.
-        </mj-text>
-        <mj-text css-class="element_plnmr" background-color="#e4e4e4" font-size="10px" line-height="15px" padding="0px 25px 10px 25px" color="#000000">
-          Este mensaje y cualquier documento adjunto son confidenciales y destinados exclusivamente al destinatario. Si usted no es el destinatario previsto, por favor notifíquelo al remitente y elimine este mensaje.
-        </mj-text>
-        <mj-divider css-class="element_4i12f" border-width="4px" border-color="#e00707" padding="10px 0px 0px 0px" />
-      </mj-column>
-    </mj-section>
+      <!-- Pharmacovigilance / barcode -->
+      <mj-section css-class="section_5p8cd" background-color="#e4e4e4" padding="0px 0px 5px 0px">
+        <mj-column css-class="column_rlfbb" width="20%">
+          <mj-image css-class="element_d4bt4" padding="10px 15px 0px 15px" src="https://d936lhxp4lgiz.cloudfront.net/873e70d2274a831c42320b777e100e9dd74f0ea3/c89966fe2a64_0c1df1766ca1_af0b5d88ea22_barcode.gif" width="59px" />
+        </mj-column>
+        <mj-column css-class="column_2142f" width="80%">
+          <mj-text css-class="element_ext3y" font-size="10px" line-height="15px" color="#000000" container-background-color="#e4e4e4" padding="10px 10px 10px 10px">
+            Para comunicar sospechas de reacciones adversas, siga los canales habituales de farmacovigilancia de su centro o autoridad sanitaria competente.
+          </mj-text>
+        </mj-column>
+      </mj-section>
+
+      <!-- Data protection / disclaimer -->
+      <mj-section css-class="section_o8z0g" background-color="#edebe3" padding="0px 0px">
+        <mj-column css-class="column_j4ove" width="100%">
+          <mj-text css-class="element_jm1wp" container-background-color="#e4e4e4" font-size="10px" line-height="15px" color="#000000" padding="10px 25px">
+            Este correo electrónico ha sido enviado de acuerdo con la normativa vigente de protección de datos. Si desea dejar de recibir comunicaciones, póngase en contacto con el responsable correspondiente.
+          </mj-text>
+          <mj-text css-class="element_plnmr" container-background-color="#e4e4e4" font-size="10px" line-height="15px" color="#000000" padding="0px 25px 10px 25px">
+            Este mensaje y cualquier documento adjunto son confidenciales y dirigidos exclusivamente a su destinatario. Si usted no es el destinatario previsto, por favor notifíquelo y elimine este mensaje.
+          </mj-text>
+          <mj-divider css-class="element_4i12f" border-width="4px" border-style="solid" border-color="#e00707" padding="10px 0px 0px 0px" />
+        </mj-column>
+      </mj-section>
+    </mj-wrapper>
   </mj-body>
 </mjml>
